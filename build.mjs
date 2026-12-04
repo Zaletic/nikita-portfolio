@@ -9,6 +9,7 @@ import { ridepodInterview } from "./ridepod-interview.mjs";
 import { vrDoc } from "./vr-doc.mjs";
 import { arDoc } from "./ar-doc.mjs";
 import { railwayDoc } from "./railway-doc.mjs";
+import { careDoc } from "./care-doc.mjs";
 const SITE = {
   name: "Nikita Bangia",
   role: "UI/UX Designer",
@@ -56,6 +57,22 @@ const allProjects = [
     links: {
       "streetly-pdf/page-18": { href: "https://www.figma.com/proto/rvhsfg03eP5YToJJdNV4sP/main-E-Bike-rental---Streetly?node-id=46-1085&viewport=199%2C220%2C0.16&t=Y48qt2iz9rvZYHWS-1&scaling=scale-down&content-scaling=fixed&page-id=46%3A1084", left: 8.69, top: 11.05, width: 25.4, height: 15.84, label: "Open the Streetly interactive prototype" },
     },
+  },
+  {
+    slug: "care-check-in",
+    homeOff: true,
+    fig: "tap",
+    homeImg: "/img/care-card.webp",
+    homeTitle: "Care Check-in - Human-Computer Interaction",
+    title: "Care Check-in",
+    cover: "/img/care-card.webp",
+    tight: true,
+    pos: "center",
+    blurb:
+      "A safety net for elders who live alone. Fall alerts and a daily video check-in make sure the right people find out quickly when something is wrong.",
+    meta: { Timeline: "Oct/Nov 2026", Role: ["UX Researcher", "Product Designer"], Course: "Human-Computer Interaction", Prototype: "Working web prototype" },
+    docHtml: careDoc,
+    gallery: [],
   },
   {
     slug: "railway-network",
@@ -233,7 +250,7 @@ const page = ({ title, desc, active, body, bodyClass = "", og = "/img/streetly-c
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/css/style.css?v=rw26" />
+<link rel="stylesheet" href="/css/style.css?v=rw27" />
 </head>
 <body class="${bodyClass}"${bodyStyle ? ` style="${bodyStyle}"` : ""}>
 ${nav(active)}
@@ -402,6 +419,7 @@ const THEMES = {
   "dau-ridepod": { bg: "#DCEEF7", ink: "#0B3A57", line: "#0A8FC4", grid: "rgba(11,58,87,0.07)" },
   "vr-tattoo-studio": { bg: "#1C1714", ink: "#F3E7D6", accent: "#E8793B", line: "#E8793B", grid: "rgba(243,231,214,0.07)" },
   groomcue: { bg: "#004B87", ink: "#FFFFFF", accent: "#FFC928", line: "#FFC928", grid: "rgba(255,255,255,0.08)" },
+  "care-check-in": { bg: "#F2EEE3", ink: "#223230", line: "#C4431E", grid: "rgba(34,50,48,0.07)" },
   "bridging-the-trust-gap": { bg: "#F4F0EC", ink: "#3B3835", line: "#3B3835", grid: "rgba(59,56,53,0.08)" },
 };
 const hot = (key) =>
