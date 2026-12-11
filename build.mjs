@@ -62,10 +62,10 @@ const allProjects = [
     slug: "care-check-in",
     homeOff: true,
     fig: "tap",
-    homeImg: "/img/care-card.webp",
+    homeImg: "/img/care-card-v2.webp",
     homeTitle: "Care Check-in - Human-Computer Interaction",
     title: "Care Check-in",
-    cover: "/img/care-card.webp",
+    cover: "/img/care-card-v2.webp",
     tight: true,
     pos: "center",
     blurb:
