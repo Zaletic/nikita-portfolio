@@ -233,7 +233,7 @@ const favicon = `data:image/svg+xml,${encodeURIComponent(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#F7F2E6"/><circle cx="32" cy="32" r="21" fill="none" stroke="#F21317" stroke-width="4"/><path d="M23 35c2 5 16 5 18 0" fill="none" stroke="#F21317" stroke-width="4" stroke-linecap="round"/><circle cx="25" cy="27" r="2.6" fill="#F21317"/><circle cx="39" cy="27" r="2.6" fill="#F21317"/></svg>`
 )}`;
 
-const page = ({ title, desc, active, body, bodyClass = "", og = "/img/streetly-cover.webp", bodyStyle = "", themeColor = "#F7F2E6", figs = false }) => `<!doctype html>
+const page = ({ title, desc, active, body, bodyClass = "", og = "/img/og-card-v2.png", bodyStyle = "", themeColor = "#F7F2E6", figs = false }) => `<!doctype html>
 <html lang="en" class="no-js">
 <head>
 <meta charset="utf-8" />
@@ -244,7 +244,8 @@ const page = ({ title, desc, active, body, bodyClass = "", og = "/img/streetly-c
 <meta name="theme-color" content="${themeColor}" />
 <meta property="og:title" content="${title}" />
 <meta property="og:description" content="${desc}" />
-<meta property="og:image" content="${og}" />
+<meta property="og:image" content="${og.startsWith("/") ? "https://nikitabangia.vercel.app" + og : og}" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="og:type" content="website" />
 <link rel="icon" href="${favicon}" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
