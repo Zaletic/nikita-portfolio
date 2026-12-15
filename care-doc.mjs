@@ -89,7 +89,7 @@ export const careDoc = `
   <div class="cc-screens" tabindex="0" role="group" aria-label="Screens from the daily check-in">
     ${phone("missed-v2", "Missed call screen", "A single missed call: no alert")}
     ${phone("video", "Video check-in screen", "The video check-in")}
-    ${phone("report-v2", "Circumplex report for the 2 pm call", "How her mood moved in the call")}
+    ${phone("report-v3", "Circumplex report for the 2 pm call", "How her mood moved in the call")}
   </div>
 </section>
 
