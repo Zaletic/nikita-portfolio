@@ -23,7 +23,7 @@ const allProjects = [
   {
     slug: "streetly",
     fig: "streetly",
-    homeImg: "/img/streetly-card-v3.webp",
+    homeImg: "/img/streetly-card-v4.webp",
     homeTitle: "STREETLY - UI/UX Design",
     title: "Streetly",
     cover: "/img/streetly-cover.webp",
