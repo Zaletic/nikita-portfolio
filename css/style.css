@@ -936,7 +936,7 @@ html:has(.gallery.tight) { scroll-snap-type: y proximity; }
 .cc .cc-after { margin-top: 28px; }
 /* research: reference material, so quieter and denser */
 .cc-findings { display: grid; grid-template-columns: 1fr 1fr; column-gap: 70px; margin-top: 44px; }
-.cc-findings > div { border-top: 1px solid rgba(34,50,48,.22); padding: 20px 0 30px; }
+.cc-findings > div { border-top: 1px solid color-mix(in srgb, var(--text) 25%, transparent); padding: 20px 0 30px; }
 .cc-findings h3, .cc-h3 { font: 400 28px/1.15 "Instrument Serif", serif; margin-top: 6px; }
 .cc-findings p { font: 400 16px/1.55 var(--sans); margin-top: 6px; max-width: 52ch; }
 .cc-flow { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: s; }
@@ -944,7 +944,7 @@ html:has(.gallery.tight) { scroll-snap-type: y proximity; }
 .cc-flow li::before { content: "0" counter(s); display: block; font: 500 14px var(--sans); color: var(--line); }
 .cc-flow b { display: block; font: 600 18px/1.35 var(--sans); margin-top: 6px; }
 .cc-flow span { display: block; font: 400 16px/1.5 var(--sans); margin-top: 4px; }
-.cc-alert { display: grid; grid-template-columns: 1.4fr .6fr; gap: 64px; margin-top: 48px; padding: 48px 56px; border-radius: 16px; background: #223230; color: #f2eee3; align-items: center; }
+.cc-alert { display: grid; grid-template-columns: 1.4fr .6fr; gap: 64px; margin-top: 48px; padding: 48px 56px; border-radius: 16px; background: #24453F; color: #f2eee3; border: 1px solid rgba(242,238,227,.18); align-items: center; }
 .cc-alert .cc-h3 { font-size: clamp(36px, 3.8vw, 54px); margin-top: 0; }
 .cc-alert .cc-phone img { max-width: 250px; border-color: #0d1413; }
 .cc-ladder { list-style: none; margin: 28px 0 0; padding: 0; counter-reset: l; }
@@ -961,7 +961,7 @@ html:has(.gallery.tight) { scroll-snap-type: y proximity; }
 .cc .cc-personas { display: block; width: 100%; height: auto; margin: 24px 0 0; border-radius: 14px; }
 @media (min-width: 861px) { .cc .rw-split figure:has(.cc-mood) { width: 70%; justify-self: end; margin: 0; } }
 .cc-dash-wrap { margin-top: 36px; }
-.cc .cc-dash { width: 100%; border-radius: 14px; border: 1px solid rgba(34,50,48,.15); }
+.cc .cc-dash { width: 100%; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--text) 18%, transparent); }
 .cc-list { font: 400 18px/1.6 var(--sans); padding-left: 20px; margin-top: 18px; }
 .cc .cc-end { margin-top: 90px; padding-bottom: 0; text-align: center; }
 .cc-end .rw-lab { justify-content: center; }

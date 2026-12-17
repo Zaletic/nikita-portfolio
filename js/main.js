@@ -139,7 +139,8 @@
   /* case-study pages: home palette up top, project palette from the first image down */
   const gal = $(".gallery, .doc, .sdoc, .vr, .rw");
   if (gal && document.body.classList.contains("project-page")) {
-    const sync = () => document.body.classList.toggle("case-on", gal.getBoundingClientRect().top < innerHeight * 0.5);
+    const foot = $(".footer");
+    const sync = () => document.body.classList.toggle("case-on", gal.getBoundingClientRect().top < innerHeight * 0.5 && foot.getBoundingClientRect().top > 80);
     addEventListener("scroll", sync, { passive: true });
     addEventListener("resize", sync);
     sync();

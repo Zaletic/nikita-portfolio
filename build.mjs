@@ -250,7 +250,7 @@ const page = ({ title, desc, active, body, bodyClass = "", og = "/img/og-card-v2
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/css/style.css?v=rw34" />
+<link rel="stylesheet" href="/css/style.css?v=rw35" />
 </head>
 <body class="${bodyClass}"${bodyStyle ? ` style="${bodyStyle}"` : ""}>
 ${nav(active)}
@@ -262,7 +262,7 @@ ${footer}
 ${figs ? `<script>window.__figs={};window.hairline=function(f){window.__figs[f.name]=f}</script>
 <script src="/js/hairline-kernel.js" defer></script>
 ${projects.map((p) => `<script type="module" src="/hairline/${p.fig}.js"></script>`).join("")}
-` : ""}<script src="/js/main.js?v=rw4" defer></script>
+` : ""}<script src="/js/main.js?v=rw5" defer></script>
 </body>
 </html>
 `;
@@ -419,7 +419,7 @@ const THEMES = {
   "dau-ridepod": { bg: "#DCEEF7", ink: "#0B3A57", line: "#0A8FC4", grid: "rgba(11,58,87,0.07)" },
   "vr-tattoo-studio": { bg: "#1C1714", ink: "#F3E7D6", accent: "#E8793B", line: "#E8793B", grid: "rgba(243,231,214,0.07)" },
   groomcue: { bg: "#004B87", ink: "#FFFFFF", accent: "#FFC928", line: "#FFC928", grid: "rgba(255,255,255,0.08)" },
-  "care-check-in": { bg: "#F2EEE3", ink: "#223230", line: "#C4431E", grid: "rgba(34,50,48,0.07)" },
+  "care-check-in": { bg: "#223230", ink: "#F2EEE3", accent: "#F4CDB4", line: "#F4CDB4", grid: "rgba(242,238,227,0.06)" },
   "bridging-the-trust-gap": { bg: "#F4F0EC", ink: "#3B3835", line: "#3B3835", grid: "rgba(59,56,53,0.08)" },
 };
 const hot = (key) =>
