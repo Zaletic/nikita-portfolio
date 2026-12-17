@@ -419,7 +419,7 @@ const THEMES = {
   "dau-ridepod": { bg: "#DCEEF7", ink: "#0B3A57", line: "#0A8FC4", grid: "rgba(11,58,87,0.07)" },
   "vr-tattoo-studio": { bg: "#1C1714", ink: "#F3E7D6", accent: "#E8793B", line: "#E8793B", grid: "rgba(243,231,214,0.07)" },
   groomcue: { bg: "#004B87", ink: "#FFFFFF", accent: "#FFC928", line: "#FFC928", grid: "rgba(255,255,255,0.08)" },
-  "care-check-in": { bg: "#223230", ink: "#F2EEE3", accent: "#F4CDB4", line: "#F4CDB4", grid: "rgba(242,238,227,0.06)" },
+  "care-check-in": { bg: "#D5E5E5", ink: "#223230", accent: "#24453F", line: "#24453F", grid: "rgba(34,50,48,0.07)" },
   "bridging-the-trust-gap": { bg: "#F4F0EC", ink: "#3B3835", line: "#3B3835", grid: "rgba(59,56,53,0.08)" },
 };
 const hot = (key) =>
