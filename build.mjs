@@ -107,6 +107,21 @@ const allProjects = [
     ],
   },
   {
+    slug: "groomcue",
+    fig: "tap",
+    homeImg: "/img/groomcue-card-v4.webp",
+    homeTitle: "GroomCue - Phygital Product Design",
+    title: "GroomCue",
+    cover: "/img/groomcue-card-v4.webp",
+    tight: true,
+    pos: "center",
+    blurb:
+      "A phygital grooming companion for small dogs. GroomCue keeps a dog calm and engaged through light, sound and treats, so the groomer can stay focused on grooming.",
+    meta: { Duration: "3 weeks", Timeline: "July/Aug 2026", Role: "Product Designer", Deliverables: "PoC / Prototype" },
+    docHtml: groomcueDoc,
+    gallery: [],
+  },
+  {
     slug: "dau-ridepod",
     extraHtml: ridepodInterview,
     fig: "tap",
@@ -139,21 +154,6 @@ const allProjects = [
       ["full", "ridepod-pdf/page-17"],
       ["full", "ridepod-pdf/page-18"],
     ],
-  },
-  {
-    slug: "groomcue",
-    fig: "tap",
-    homeImg: "/img/groomcue-card-v4.webp",
-    homeTitle: "GroomCue - Phygital Product Design",
-    title: "GroomCue",
-    cover: "/img/groomcue-card-v4.webp",
-    tight: true,
-    pos: "center",
-    blurb:
-      "A phygital grooming companion for small dogs. GroomCue keeps a dog calm and engaged through light, sound and treats, so the groomer can stay focused on grooming.",
-    meta: { Duration: "3 weeks", Timeline: "July/Aug 2026", Role: "Product Designer", Deliverables: "PoC / Prototype" },
-    docHtml: groomcueDoc,
-    gallery: [],
   },
   {
     slug: "vr-tattoo-studio",
