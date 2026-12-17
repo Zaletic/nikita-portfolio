@@ -60,7 +60,6 @@ const allProjects = [
   },
   {
     slug: "care-check-in",
-    homeOff: true,
     fig: "tap",
     homeImg: "/img/care-card-v2.webp",
     homeTitle: "Care Check-in - Human-Computer Interaction",
@@ -76,6 +75,7 @@ const allProjects = [
   },
   {
     slug: "railway-network",
+    homeOff: true,
     fig: "railway",
     homeImg: "/img/railway-card-v3.webp",
     homeTitle: "Railway Network - Information &amp; UI Design",
