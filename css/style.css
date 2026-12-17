@@ -958,7 +958,7 @@ html:has(.gallery.tight) { scroll-snap-type: y proximity; }
 .cc-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; max-width: 840px; margin: 48px auto 0; align-items: start; }
 .cc .cc-screens .cc-phone img { max-width: 230px; }
 .cc .cc-mood { border-radius: 14px; width: 100%; }
-.cc .cc-personas { display: block; width: 100%; height: auto; margin-top: 36px; }
+.cc .cc-personas { display: block; width: 100%; max-width: 900px; height: auto; margin: 24px auto 0; border-radius: 14px; }
 @media (min-width: 861px) { .cc .rw-split figure:has(.cc-mood) { width: 70%; justify-self: end; margin: 0; } }
 .cc-dash-wrap { margin-top: 36px; }
 .cc .cc-dash { width: 100%; border-radius: 14px; border: 1px solid rgba(34,50,48,.15); }

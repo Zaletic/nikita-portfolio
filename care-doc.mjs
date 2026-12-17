@@ -38,7 +38,7 @@ export const careDoc = `
     <div><h2 class="rw-h">Rahul</h2><p class="rw-sub">41 · her son · works in Pune</p>
       <p class="rw-p">He wants to know quickly when something is actually wrong, get facts first with a one-tap reply, and hand over to someone nearby when he cannot go.</p></div>
   </div>
-  <picture><source media="(max-width: 600px)" srcset="/img/care/personas-m-v1.svg" width="520" height="1120" /><img class="cc-personas" src="/img/care/personas-v1.svg" width="1200" height="520" alt="Kamla Ji with tea at home in Lucknow, linked to Rahul at his desk in Pune, whose phone shows a possible fall alert" loading="lazy" /></picture>
+  <picture><source media="(max-width: 600px)" srcset="/img/care/personas-m-v2.svg" width="560" height="240" /><img class="cc-personas" src="/img/care/personas-v2.svg" width="1064" height="240" alt="Kamla Ji at her home in Lucknow, with a fall alert travelling to Rahul in Pune" loading="lazy" /></picture>
 </section>
 
 <section class="rw-sec" data-reveal>
